@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+*.tar
+*.tar.gz
+*.zip
+runs/
+logs/
+outputs/
+wandb/
+lightning_logs/
+checkpoints/
+params/
+*.ipynb_checkpoints/
+data/
+
+# --- allow small text configs inside params/ and data/ ---
+# ignore everything first...
+params/**
+data/**
+
+# ...then un-ignore specific small/text formats
+!params/**/*.md
+!params/**/*.txt
+!params/**/*.json
+!params/**/*.yaml
+!params/**/*.yml
+!data/**/*.md
+!data/**/*.txt
+!data/**/*.json
+!data/**/*.yaml
+!data/**/*.yml
+
+# still keep model weights, logs, etc. ignored
+lightning_logs/
+runs/
+outputs/
+wandb/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.bin
+*.tar
+*.tar.gz
+*.zip

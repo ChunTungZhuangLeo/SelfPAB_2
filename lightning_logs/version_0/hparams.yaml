@@ -1,0 +1,23 @@
+args:
+  batch_size: 8
+  d_model: 512
+  dim_feedforward: 1024
+  dim_prediction_head: null
+  dropout: 0.1
+  epochs: 300
+  input_dim: 387
+  loss: maskedL1
+  lr: 1e-4
+  lr_scheduler: LinearWUSchedule
+  metrics: null
+  n_encoder_layers: 4
+  n_prediction_head_layers: 1
+  nhead: 8
+  optimizer: AdamW
+  output_activation: null
+  output_dim: 387
+  positional_encoding: AbsolutePositionalEncoding
+  seq_operation: null
+  sequence_length: 561
+  total_step_count: 168600
+  weight_decay: 1e-5
